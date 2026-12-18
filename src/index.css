@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #111827;
+  color: #f3f4f6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.header p {
+  color: #9ca3af;
+  margin-top: 6px;
+}
+
+.movie-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #1f2937;
+  padding: 24px;
+  border-radius: 16px;
+  margin: 24px 0;
+}
+
+.movie-form h2 {
+  margin: 0;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #111827;
+  color: #f3f4f6;
+  font: inherit;
+}
+
+textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary {
+  background: #f59e0b;
+  color: #111827;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  align-self: flex-start;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 24px;
+  padding: 0;
+  filter: grayscale(1);
+  opacity: 0.35;
+  transition: transform 0.1s;
+}
+
+.star.on {
+  filter: none;
+  opacity: 1;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.movie-card {
+  background: #1f2937;
+  border-radius: 16px;
+  padding: 20px;
+  border-top: 4px solid #f59e0b;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-top h3 {
+  margin: 0;
+}
+
+.remove {
+  background: #7f1d1d;
+  color: #fecaca;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.given {
+  color: #fbbf24;
+  margin: 8px 0;
+}
+
+.review p {
+  color: #d1d5db;
+  margin: 8px 0;
+}
+
+.link {
+  background: none;
+  border: none;
+  color: #60a5fa;
+  padding: 0;
+}
+
+.edit {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty {
+  color: #9ca3af;
+  text-align: center;
+}
